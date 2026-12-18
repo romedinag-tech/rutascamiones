@@ -1,34 +1,34 @@
 {
- "version": 3,
+ "version": 4,
  "fecha": "2026-12-18",
  "sitio": "https://romedinag-tech.github.io/rutascamiones/",
- "cambio": "v3: actualización",
+ "cambio": "v4: actualización",
  "controles": {
-  "arcos": 192752,
-  "tramos": 137089,
-  "cadenas": 16020,
-  "cadenas_dibujadas": 14982,
-  "puntos_trazo": 65995,
+  "arcos": 192749,
+  "tramos": 137087,
+  "cadenas": 16019,
+  "cadenas_dibujadas": 14965,
+  "puntos_trazo": 65960,
   "arcos_sin_geometria": {
    "arcos": 44,
    "camkm_dia": 0.0
   },
   "umbral_dibujo_camiones_dia": 0.5,
   "fuera_del_dibujo": {
-   "cadenas": 1038,
-   "km": 5185.8,
-   "camkm": 128.6
+   "cadenas": 1054,
+   "km": 5198.6,
+   "camkm": 130.5
   },
-  "camkm_dia_suman": 11061570,
+  "camkm_dia_suman": 11090816,
   "camkm_dia_dibujados_pct": 99.999,
-  "km_red_con_camiones": 29575.5,
+  "km_red_con_camiones": 29571.0,
   "puntos_conteo": 472,
   "camiones_dia_base_suman": 79522.9,
-  "contraste_mediana_pct": 28.3,
+  "contraste_mediana_pct": 27.8,
   "contraste_sobre_100": 105
  },
  "sha256_index_html": {
-  "local": "059e11e7aafd06d660ad0dae17626821d6a5b4e82e6254938e23faab4a72b9ae",
-  "lf_normalizado": "27fc12969be640649a3e467ebb41416163f48069f264b954bc6295e31b7251bd"
+  "local": "7b6a416dbb2501737b075e8a5393a552b9869900dbcf953cff94c058cc2c7c64",
+  "lf_normalizado": "f6891f10d113d0edfbd12471bfaea64a31c342e1c6fc2ed2a01e35de1515a161"
  }
 }
